@@ -27,11 +27,13 @@ A simple and interactive coin toss game built with HTML, CSS, and JavaScript. Te
 ## 📦 Installation
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/cipher2213/coin-toss.git
    ```
 
 2. Navigate to the project directory:
+
    ```bash
    cd coin-toss
    ```
@@ -56,6 +58,7 @@ coin-toss/
 ## 🎨 Customization
 
 You can easily customize the game by modifying:
+
 - **Colors**: Edit the CSS variables in `style.css`
 - **Coin emojis**: Change the emojis in `script.js`
 - **Animation speed**: Adjust the transition duration in `style.css`
